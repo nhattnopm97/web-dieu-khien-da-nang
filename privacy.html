@@ -7,6 +7,7 @@
   <meta name="description" content="Chính sách quyền riêng tư chính thức của ứng dụng Điều khiển đa năng (com.phanmanhnhat.iracremote).">
   <link rel="icon" type="image/png" href="./assets/app-icon.png">
   <link rel="stylesheet" href="./styles.css">
+  <script src="./nav.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -18,7 +19,7 @@
       <nav aria-label="Điều hướng trang chính sách">
         <ul class="nav-list">
           <li><a href="./index.html">Trang chủ giới thiệu</a></li>
-          <li><a href="#chinh-sach-vi">Tiếng Việt</a></li>
+          <li><a class="is-active" aria-current="location" href="#chinh-sach-vi">Tiếng Việt</a></li>
           <li><a href="#chinh-sach-en">English</a></li>
         </ul>
       </nav>
@@ -26,12 +27,30 @@
   </header>
 
   <main class="container main-content">
-    <article id="chinh-sach-vi" class="card">
+    <article id="chinh-sach-vi" class="card card-policy">
       <span class="badge">Google Play Privacy Policy</span>
       <h1>Chính sách quyền riêng tư — Điều khiển đa năng</h1>
       <p class="meta-line">
         Mã gói: <code>com.phanmanhnhat.iracremote</code> • Ngày hiệu lực: 18/12/2026 • Nhà phát triển: Phan Mạnh Nhật
       </p>
+      <ul class="policy-highlights" aria-label="Tóm tắt cam kết quyền riêng tư">
+        <li class="policy-highlight-item">
+          <span class="policy-highlight-title">Không thu thập dữ liệu</span>
+          <p class="policy-highlight-desc">Không gửi thông tin lên máy chủ.</p>
+        </li>
+        <li class="policy-highlight-item">
+          <span class="policy-highlight-title">Lưu 100% cục bộ</span>
+          <p class="policy-highlight-desc">Chỉ lưu trên điện thoại của bạn.</p>
+        </li>
+        <li class="policy-highlight-item">
+          <span class="policy-highlight-title">Không tài khoản &amp; quảng cáo</span>
+          <p class="policy-highlight-desc">Mở dùng ngay, không theo dõi.</p>
+        </li>
+        <li class="policy-highlight-item">
+          <span class="policy-highlight-title">Chỉ dùng quyền IR</span>
+          <p class="policy-highlight-desc">Không xin vị trí, camera, danh bạ.</p>
+        </li>
+      </ul>
 
       <h2>1. Cam kết không thu thập dữ liệu</h2>
       <p>
