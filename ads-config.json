@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "adsEnabled": true,
+  "useTestAds": true,
+  "androidBannerUnitId": "ca-app-pub-3940256099942544/9214589741",
+  "iosBannerUnitId": "ca-app-pub-3940256099942544/2435281174",
+  "minAppVersionCodeForRealAds": 4,
+  "updatedAt": "2026-12-22"
+}
