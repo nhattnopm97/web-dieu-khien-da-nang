@@ -7,6 +7,7 @@ Dự án web tĩnh độc lập phục vụ giới thiệu ứng dụng **Điề
 - `index.html`: Trang chủ giới thiệu ứng dụng + tóm tắt quyền riêng tư + Hỏi đáp nhanh.
 - `huong-dan.html`: Hướng dẫn sử dụng cho bản 1.6 trở lên.
 - `privacy.html`: Chính sách quyền riêng tư đầy đủ (Việt/Anh), là bản duy nhất có hiệu lực và được dẫn từ Google Play và trong ứng dụng.
+- `co-gi-moi.html`: Thay đổi trong từng phiên bản. Mỗi lần ra bản mới, thêm một mục ở trên cùng và đổi số phiên bản trong `index.html`.
 - `styles.css`: Giao diện chuẩn **Cool Air Light** đồng bộ với ứng dụng Android.
 - `assets/app-icon.png`: Biểu tượng ứng dụng 512×512.
 - `.nojekyll`: Đảm bảo GitHub Pages phục vụ file tĩnh trực tiếp.
