@@ -5,6 +5,7 @@ Dự án web tĩnh độc lập phục vụ giới thiệu ứng dụng **Điề
 ## Cấu trúc thư mục
 
 - `index.html`: Trang chủ giới thiệu ứng dụng + tóm tắt quyền riêng tư + Hỏi đáp nhanh.
+- `huong-dan.html`: Hướng dẫn sử dụng cho bản 1.6 trở lên.
 - `privacy.html`: Chính sách quyền riêng tư đầy đủ (Việt/Anh), là bản duy nhất có hiệu lực và được dẫn từ Google Play và trong ứng dụng.
 - `styles.css`: Giao diện chuẩn **Cool Air Light** đồng bộ với ứng dụng Android.
 - `assets/app-icon.png`: Biểu tượng ứng dụng 512×512.
