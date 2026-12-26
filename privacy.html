@@ -31,7 +31,7 @@
       <span class="badge">Google Play Privacy Policy</span>
       <h1>Chính sách quyền riêng tư — Điều khiển đa năng</h1>
       <p class="meta-line">
-        Mã gói: <code>com.phanmanhnhat.iracremote</code> • Ngày hiệu lực: 24/12/2026 • Nhà phát triển: Phan Mạnh Nhật
+        Mã gói: <code>com.phanmanhnhat.iracremote</code> • Ngày hiệu lực: 26/12/2026 • Nhà phát triển: Phan Mạnh Nhật
       </p>
       <ul class="policy-highlights" aria-label="Tóm tắt cam kết quyền riêng tư">
         <li class="policy-highlight-item">
@@ -40,7 +40,7 @@
         </li>
         <li class="policy-highlight-item">
           <span class="policy-highlight-title">Lưu 100% cục bộ</span>
-          <p class="policy-highlight-desc">Remote, ngữ cảnh lưu ngay trên máy.</p>
+          <p class="policy-highlight-desc">Remote, kịch bản lưu ngay trên máy.</p>
         </li>
         <li class="policy-highlight-item">
           <span class="policy-highlight-title">Quảng cáo Google AdMob</span>
@@ -65,17 +65,30 @@
         <li>Tương tác với ứng dụng và quảng cáo, cùng nhật ký sự cố/chẩn đoán kỹ thuật.</li>
       </ul>
       <p>
-        Xem thêm tại <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Chính sách quảng cáo của Google</a> và <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a>. Người dùng tại EEA/UK có thể quản lý lựa chọn đồng ý qua hộp thoại Google UMP; mọi người dùng Android có thể đặt lại hoặc tắt cá nhân hóa quảng cáo tại <em>Cài đặt → Google → Quảng cáo (Ads)</em>.
+        Xem thêm tại <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Chính sách quảng cáo của Google</a> và <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Chính sách quyền riêng tư của Google</a>. Tại những khu vực được yêu cầu (như EEA/UK), bạn có thể chọn trong hộp thoại Google UMP và đổi lại bất cứ lúc nào ở cuối tab <em>Hướng dẫn</em> trong ứng dụng; mọi người dùng Android có thể đặt lại hoặc tắt cá nhân hóa quảng cáo tại <em>Cài đặt → Google → Quảng cáo (Ads)</em>.
+      </p>
+
+      <p>
+        Khi mở, ứng dụng cũng tải một tệp cấu hình quảng cáo công khai từ GitHub Pages. Yêu cầu này không kèm dữ liệu cá nhân, nhưng GitHub có thể thấy địa chỉ IP của bạn như khi mở một trang web.
       </p>
 
       <h2>2. Lưu trữ cục bộ trên thiết bị</h2>
       <p>
-        Danh sách remote, ngữ cảnh và lịch hẹn giờ bạn tạo chỉ được lưu trực tiếp trên thiết bị cá nhân (AsyncStorage) và bị xóa hoàn toàn khi bạn gỡ ứng dụng hoặc xóa bộ nhớ ứng dụng trong cài đặt Android.
+        Danh sách remote, kịch bản, lịch hẹn giờ và thông tin ghép đôi Smart TV (địa chỉ trong mạng nhà, mã ghép đôi) chỉ được lưu trên thiết bị của bạn và bị xóa hoàn toàn khi bạn gỡ ứng dụng hoặc xóa bộ nhớ ứng dụng trong cài đặt Android.
       </p>
 
       <h2>3. Quyền hệ thống</h2>
+      <ul class="policy-list">
+        <li><strong>Hồng ngoại</strong> (<code>TRANSMIT_IR</code>): phát tín hiệu tới điều hòa, TV tương thích.</li>
+        <li><strong>Mạng</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): gửi lệnh tới Smart TV trong mạng Wi-Fi nhà bạn và tải quảng cáo.</li>
+        <li><strong>Tìm Smart TV</strong> (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>): quét TV trong mạng nội bộ bằng <code>mDNS</code>/<code>SSDP</code>. Ứng dụng <strong>không</strong> thu thập mật khẩu Wi-Fi, tên mạng (SSID) và không gửi thông tin mạng nội bộ lên máy chủ nào.</li>
+        <li><strong>Hẹn giờ</strong> (<code>SCHEDULE_EXACT_ALARM</code>, <code>RECEIVE_BOOT_COMPLETED</code>): gửi lệnh hồng ngoại đúng giờ bạn đặt và giữ lịch hẹn sau khi khởi động lại máy. Bạn có thể tắt trong phần "Báo thức và lời nhắc" của Android.</li>
+        <li><strong>Rung</strong> (<code>VIBRATE</code>): phản hồi khi bấm nút.</li>
+        <li><strong>Mã quảng cáo</strong> (<code>AD_ID</code> và các quyền quảng cáo của Google): phục vụ Google AdMob.</li>
+        <li><strong>Quyền kỹ thuật</strong> (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>): do các thư viện đi kèm khai báo, không dùng để thu thập dữ liệu.</li>
+      </ul>
       <p>
-        Ứng dụng chỉ sử dụng quyền <code>android.permission.TRANSMIT_IR</code> để phát tín hiệu hồng ngoại tới điều hòa/TV tương thích; quyền mạng và khám phá thiết bị nội bộ (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>) để quét (<code>mDNS</code>/<code>SSDP</code>) và điều khiển Smart TV trong mạng Wi-Fi gia đình của bạn — <strong>KHÔNG</strong> thu thập mật khẩu Wi-Fi, tên mạng (SSID) hay gửi dữ liệu mạng lên bất kỳ máy chủ nào; cùng quyền mã quảng cáo (<code>com.google.android.gms.permission.AD_ID</code>) phục vụ Google AdMob. Ứng dụng không truy cập vị trí GPS chính xác, danh bạ, camera, micro hay tệp riêng tư.
+        Ứng dụng không truy cập vị trí GPS chính xác, danh bạ, camera, micro hay tệp riêng tư.
       </p>
 
       <h2>4. Quyền riêng tư trẻ em &amp; Liên hệ</h2>
@@ -90,15 +103,28 @@
 
     <section id="chinh-sach-en" class="card" lang="en" aria-labelledby="en-policy-title">
       <h2 id="en-policy-title">Privacy Policy (English)</h2>
-      <p class="meta-line">Effective date: December 24, 2026 • Package: <code>com.phanmanhnhat.iracremote</code></p>
+      <p class="meta-line">Effective date: December 26, 2026 • Package: <code>com.phanmanhnhat.iracremote</code></p>
       <p>
-        <strong>Universal IR Remote</strong> (<strong>Điều khiển đa năng</strong>), developed by Phan Mạnh Nhật, requires no account or login and stores all user-created remote profiles, scenes, and timers locally on the device (via AsyncStorage). The developer does not operate a backend server or personally collect user profiles.
+        <strong>Universal IR Remote</strong> (<strong>Điều khiển đa năng</strong>), developed by Phan Mạnh Nhật, requires no account or login and stores your remotes, scenes, timers and Smart TV pairing details (local network address and pairing key) only on your device. They are deleted when you uninstall the app or clear its data. The developer does not operate a backend server or personally collect user profiles.
       </p>
       <p>
-        The app displays non-intrusive banner ads powered by <strong>Google AdMob (Google Mobile Ads SDK)</strong>. To serve, measure, and prevent fraud for ads, Google AdMob may automatically collect and share technical data over encrypted HTTPS/TLS connections, including Advertising ID (<code>AD_ID</code>), approximate location (derived from IP), app interactions, and crash/diagnostics data. Details are available in <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Policies</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. Users in the EEA/UK can manage consent via Google UMP, and all Android users can reset or opt out of personalized ads in <em>Settings → Google → Ads</em>.
+        The app displays non-intrusive banner ads powered by <strong>Google AdMob (Google Mobile Ads SDK)</strong>. To serve, measure, and prevent fraud for ads, Google AdMob may automatically collect and share technical data over encrypted HTTPS/TLS connections, including Advertising ID (<code>AD_ID</code>), approximate location (derived from IP), app interactions, and crash/diagnostics data. Details are available in <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google Advertising Policies</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>. Where required (such as the EEA/UK), you can choose in the Google UMP dialog and change your choice later at the bottom of the <em>Guide</em> tab. All Android users can reset or opt out of personalized ads in <em>Settings → Google → Ads</em>.
       </p>
       <p>
-        The app only requests <code>TRANSMIT_IR</code> (infrared control), network and local LAN discovery permissions (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>) strictly to discover (<code>mDNS</code>/<code>SSDP</code>) and control Smart TVs on your local Wi-Fi network without collecting Wi-Fi credentials, SSIDs, or sending LAN data to any server, and <code>com.google.android.gms.permission.AD_ID</code> for Google AdMob. It does not access precise GPS location, contacts, camera, microphone, or personal files, and is not directed to children under 13.
+        When it starts, the app also downloads a public ad configuration file from GitHub Pages. The request carries no personal data, but GitHub can see your IP address, as with any website.
+      </p>
+      <p>The app uses these permissions:</p>
+      <ul class="policy-list">
+        <li><strong>Infrared</strong> (<code>TRANSMIT_IR</code>): send signals to compatible air conditioners and TVs.</li>
+        <li><strong>Network</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): send commands to Smart TVs on your home Wi-Fi and load ads.</li>
+        <li><strong>Smart TV discovery</strong> (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>): find TVs on your local network with <code>mDNS</code>/<code>SSDP</code>. The app does not collect Wi-Fi passwords or network names (SSIDs), and does not send local network details to any server.</li>
+        <li><strong>Timers</strong> (<code>SCHEDULE_EXACT_ALARM</code>, <code>RECEIVE_BOOT_COMPLETED</code>): send infrared commands at the time you set, and keep timers after a restart. You can turn this off under "Alarms &amp; reminders" in Android settings.</li>
+        <li><strong>Vibration</strong> (<code>VIBRATE</code>): feedback when you press a button.</li>
+        <li><strong>Advertising ID</strong> (<code>AD_ID</code> and Google's ad permissions): used by Google AdMob.</li>
+        <li><strong>Technical permissions</strong> (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>): declared by bundled libraries, not used to collect data.</li>
+      </ul>
+      <p>
+        The app does not access precise GPS location, contacts, camera, microphone, or personal files. It is not directed to children under 13, and we do not knowingly collect personal information from them.
       </p>
       <p>
         <strong>Support Contact:</strong> Phan Mạnh Nhật — <a href="mailto:nhatpmdev12@gmail.com">nhatpmdev12@gmail.com</a>

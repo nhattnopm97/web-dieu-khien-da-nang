@@ -4,8 +4,8 @@ Dự án web tĩnh độc lập phục vụ giới thiệu ứng dụng **Điề
 
 ## Cấu trúc thư mục
 
-- `index.html`: Trang chủ giới thiệu ứng dụng + Chính sách quyền riêng tư đầy đủ (song ngữ Việt/Anh) + Hỏi đáp nhanh.
-- `privacy.html`: Trang Chính sách quyền riêng tư chuyên biệt (tách riêng cho Google Play nếu cần dẫn trực tiếp).
+- `index.html`: Trang chủ giới thiệu ứng dụng + tóm tắt quyền riêng tư + Hỏi đáp nhanh.
+- `privacy.html`: Chính sách quyền riêng tư đầy đủ (Việt/Anh), là bản duy nhất có hiệu lực và được dẫn từ Google Play và trong ứng dụng.
 - `styles.css`: Giao diện chuẩn **Cool Air Light** đồng bộ với ứng dụng Android.
 - `assets/app-icon.png`: Biểu tượng ứng dụng 512×512.
 - `.nojekyll`: Đảm bảo GitHub Pages phục vụ file tĩnh trực tiếp.
