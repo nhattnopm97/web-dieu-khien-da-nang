@@ -79,19 +79,22 @@
       <p>
         Danh sách remote, kịch bản, lịch hẹn giờ và thông tin ghép đôi Smart TV (địa chỉ trong mạng nhà, mã ghép đôi) chỉ được lưu trên thiết bị của bạn và bị xóa hoàn toàn khi bạn gỡ ứng dụng hoặc xóa bộ nhớ ứng dụng trong cài đặt Android.
       </p>
+      <p>
+        Từ phiên bản 1.7, bạn có thể tự lưu hoặc gửi một tệp sao lưu gồm thiết bị, kịch bản và hẹn giờ lặp lại. Tệp có tên thiết bị, tên phòng và địa chỉ của Smart TV trong mạng nhà, nhưng không có mã ghép đôi. Ứng dụng chỉ tạo tệp khi bạn yêu cầu và chỉ đọc tệp bạn chọn để nhập. Khi xóa ứng dụng, tệp bạn đã lưu hoặc đã gửi vẫn còn.
+      </p>
 
       <h2>3. Quyền hệ thống</h2>
       <ul class="policy-list">
-        <li><strong>Hồng ngoại</strong> (<code>TRANSMIT_IR</code>): phát tín hiệu tới điều hòa, TV tương thích.</li>
+        <li><strong>Hồng ngoại</strong> (<code>TRANSMIT_IR</code>): phát tín hiệu tới điều hòa, TV, quạt, đầu thu tương thích.</li>
         <li><strong>Mạng</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): gửi lệnh tới Smart TV trong mạng Wi-Fi nhà bạn và tải quảng cáo.</li>
         <li><strong>Tìm Smart TV</strong> (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>): quét TV trong mạng nội bộ bằng <code>mDNS</code>/<code>SSDP</code>. Ứng dụng <strong>không</strong> thu thập mật khẩu Wi-Fi, tên mạng (SSID) và không gửi thông tin mạng nội bộ lên máy chủ nào.</li>
         <li><strong>Hẹn giờ</strong> (<code>SCHEDULE_EXACT_ALARM</code>, <code>RECEIVE_BOOT_COMPLETED</code>): gửi lệnh hồng ngoại đúng giờ bạn đặt và giữ lịch hẹn sau khi khởi động lại máy. Bạn có thể tắt trong phần "Báo thức và lời nhắc" của Android.</li>
         <li><strong>Rung</strong> (<code>VIBRATE</code>): phản hồi khi bấm nút.</li>
         <li><strong>Mã quảng cáo</strong> (<code>AD_ID</code> và các quyền quảng cáo của Google): phục vụ Google AdMob.</li>
-        <li><strong>Quyền kỹ thuật</strong> (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>): do các thư viện đi kèm khai báo, không dùng để thu thập dữ liệu.</li>
+        <li><strong>Quyền kỹ thuật</strong> (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>): giữ kịch bản chạy hết các bước khi bạn bấm từ màn hình chính; một số thư viện đi kèm cũng khai báo. Không dùng để thu thập dữ liệu.</li>
       </ul>
       <p>
-        Ứng dụng không truy cập vị trí GPS chính xác, danh bạ, camera, micro hay tệp riêng tư.
+        Ứng dụng không truy cập vị trí GPS chính xác, danh bạ, camera hay micro, và chỉ mở tệp sao lưu do bạn chọn.
       </p>
 
       <h2>4. Quyền riêng tư trẻ em &amp; Liên hệ</h2>
@@ -119,18 +122,21 @@
       <p>
         From version 1.6, you can buy a support pack that turns off the ads. Google Play handles the whole payment under Google's own policies. The app only learns which pack was bought and never receives your card or payment account details.
       </p>
+      <p>
+        From version 1.7, you can save or send a backup file with your devices, scenes and repeating timers. It includes device and room names and the local network address of your Smart TVs, but no pairing keys. The app creates this file only when you ask, and reads only the file you choose to import. Files you saved or sent remain after you uninstall the app.
+      </p>
       <p>The app uses these permissions:</p>
       <ul class="policy-list">
-        <li><strong>Infrared</strong> (<code>TRANSMIT_IR</code>): send signals to compatible air conditioners and TVs.</li>
+        <li><strong>Infrared</strong> (<code>TRANSMIT_IR</code>): send signals to compatible air conditioners, TVs, fans and TV boxes.</li>
         <li><strong>Network</strong> (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>): send commands to Smart TVs on your home Wi-Fi and load ads.</li>
         <li><strong>Smart TV discovery</strong> (<code>ACCESS_WIFI_STATE</code>, <code>CHANGE_WIFI_MULTICAST_STATE</code>): find TVs on your local network with <code>mDNS</code>/<code>SSDP</code>. The app does not collect Wi-Fi passwords or network names (SSIDs), and does not send local network details to any server.</li>
         <li><strong>Timers</strong> (<code>SCHEDULE_EXACT_ALARM</code>, <code>RECEIVE_BOOT_COMPLETED</code>): send infrared commands at the time you set, and keep timers after a restart. You can turn this off under "Alarms &amp; reminders" in Android settings.</li>
         <li><strong>Vibration</strong> (<code>VIBRATE</code>): feedback when you press a button.</li>
         <li><strong>Advertising ID</strong> (<code>AD_ID</code> and Google's ad permissions): used by Google AdMob.</li>
-        <li><strong>Technical permissions</strong> (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>): declared by bundled libraries, not used to collect data.</li>
+        <li><strong>Technical permissions</strong> (<code>WAKE_LOCK</code>, <code>FOREGROUND_SERVICE</code>): keep a scene running to its last step when you start it from the home screen; some bundled libraries declare them too. Not used to collect data.</li>
       </ul>
       <p>
-        The app does not access precise GPS location, contacts, camera, microphone, or personal files. It is not directed to children under 13, and we do not knowingly collect personal information from them.
+        The app does not access precise GPS location, contacts, camera or microphone, and opens only the backup file you choose. It is not directed to children under 13, and we do not knowingly collect personal information from them.
       </p>
       <p>
         <strong>Support Contact:</strong> Phan Mạnh Nhật — <a href="mailto:nhatpmdev12@gmail.com">nhatpmdev12@gmail.com</a>

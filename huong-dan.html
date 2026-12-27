@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hướng dẫn sử dụng — Điều khiển đa năng</title>
-  <meta name="description" content="Cách thêm điều hòa, TV và Smart TV Wi-Fi, chọn lại mã khi thiết bị không phản hồi, và chỉnh cài đặt trong ứng dụng Điều khiển đa năng.">
+  <meta name="description" content="Cách thêm điều hòa, TV, quạt, đầu thu và Smart TV Wi-Fi, hẹn giờ, sao lưu, chọn lại mã khi thiết bị không phản hồi, và chỉnh cài đặt trong ứng dụng Điều khiển đa năng.">
   <link rel="icon" type="image/png" href="./assets/app-icon.png">
   <link rel="stylesheet" href="./styles.css">
   <script src="./nav.js" defer></script>
@@ -34,17 +34,18 @@
     <section class="card">
       <h1>Hướng dẫn sử dụng</h1>
       <p class="lead">App tự chọn sẵn tên, mã và cài đặt. Bạn chỉ cần trả lời thiết bị có phản hồi hay không, và đổi lại sau nếu cần.</p>
-      <p class="meta-line">Hướng dẫn này dành cho phiên bản <code>1.6</code> trở lên.</p>
+      <p class="meta-line">Hướng dẫn này dành cho phiên bản <code>1.7</code> trở lên.</p>
     </section>
 
     <section id="them-thiet-bi" class="card" aria-labelledby="them-thiet-bi-heading">
-      <h2 id="them-thiet-bi-heading">Thêm điều hòa hoặc TV</h2>
+      <h2 id="them-thiet-bi-heading">Thêm điều hòa, TV, quạt hoặc đầu thu</h2>
       <ol class="policy-list">
-        <li>Mở tab <strong>Thêm mới</strong>, chọn Máy lạnh hoặc Tivi, rồi chọn hãng.</li>
+        <li>Mở tab <strong>Thêm mới</strong>, chọn loại thiết bị, rồi chọn hãng.</li>
         <li>Hướng đầu điện thoại vào thiết bị, cách khoảng 1–3 mét. App tự gửi lệnh Nguồn bằng mã đầu tiên.</li>
         <li>Thiết bị kêu tít, bật hoặc tắt: bấm <strong>Có, lưu lại</strong>. Không thấy gì: bấm <strong>Không, thử mã tiếp</strong>.</li>
       </ol>
       <p>Điện thoại cần có mắt phát hồng ngoại. Nếu không có, app sẽ báo ngay và đưa bạn tới phần Smart TV qua Wi-Fi.</p>
+      <p>Đầu thu chạy Android TV, như Mi Box, nên kết nối qua Wi-Fi.</p>
     </section>
 
     <section id="smart-tv" class="card" aria-labelledby="smart-tv-heading">
@@ -56,6 +57,7 @@
         <li>Bấm thử một phím rồi lưu.</li>
       </ol>
       <p>Khi router đổi địa chỉ IP của TV, app tự tìm lại TV ở lần bấm nút tiếp theo.</p>
+      <p class="notice-box">Vừa cập nhật từ bản cũ lên 1.7? Android TV đã ghép đôi trước đó cần ghép đôi lại một lần: mở TV ở màn Remote rồi bấm nút <strong>IP</strong>.</p>
     </section>
 
     <section id="khong-phan-hoi" class="card" aria-labelledby="khong-phan-hoi-heading">
@@ -78,6 +80,26 @@
       </ol>
     </section>
 
+    <section id="tu-dong" class="card" aria-labelledby="tu-dong-heading">
+      <h2 id="tu-dong-heading">Để app tự làm</h2>
+      <ol class="policy-list">
+        <li>Hẹn giờ mỗi ngày: vào tab <strong>Hẹn giờ</strong>, bấm Thêm, chọn <strong>Vào giờ nhất định</strong>, rồi chọn các ngày lặp lại. Bỏ hết các ngày thì chỉ chạy một lần.</li>
+        <li>Tạm dừng một hẹn giờ: tắt công tắc trên thẻ hẹn giờ đó.</li>
+        <li>Chạy kịch bản ngoài màn hình chính: vào Cài đặt, thêm tiện ích kịch bản. Khi kịch bản đang chạy, bấm lại để dừng.</li>
+      </ol>
+      <p>Hẹn giờ cho TV Wi-Fi chỉ chạy khi app đang mở.</p>
+    </section>
+
+    <section id="sao-luu" class="card" aria-labelledby="sao-luu-heading">
+      <h2 id="sao-luu-heading">Đổi máy hoặc chia sẻ với người nhà</h2>
+      <ol class="policy-list">
+        <li>Vào Cài đặt, mục <strong>Sao lưu và chia sẻ</strong>, bấm <strong>Lưu thành tệp</strong> hoặc <strong>Gửi cho người khác</strong>.</li>
+        <li>Trên máy mới, vào cùng mục đó và bấm <strong>Nhập từ tệp</strong>.</li>
+        <li>TV Wi-Fi cần ghép đôi lại trên máy mới: mở TV ở màn Remote rồi bấm nút <strong>IP</strong>.</li>
+      </ol>
+      <p>Chỉ gửi một thiết bị: bấm nút bút chì cạnh tên thiết bị, rồi chọn <strong>Gửi thiết bị này cho người khác</strong>.</p>
+    </section>
+
     <section id="cai-dat" class="card" aria-labelledby="cai-dat-heading">
       <h2 id="cai-dat-heading">Đổi cài đặt</h2>
       <ol class="policy-list">
@@ -90,9 +112,11 @@
 
     <section id="guide-en" class="card" lang="en" aria-labelledby="guide-en-heading">
       <h2 id="guide-en-heading">In English</h2>
-      <p><strong>Add a device.</strong> Open Add New, choose AC or TV, then the brand. Point the phone at the device: the app sends Power by itself. Tap "Yes, save it" if it responded, or "No, try the next code".</p>
-      <p><strong>Smart TV over Wi-Fi.</strong> Use the same Wi-Fi as the TV and choose "Smart TV (Wi-Fi)". The app finds the TV, then shows how to pair it.</p>
+      <p><strong>Add a device.</strong> Open Add New, choose the kind of device, then the brand. Point the phone at the device: the app sends Power by itself. Tap "Yes, save it" if it responded, or "No, try the next code".</p>
+      <p><strong>Smart TV over Wi-Fi.</strong> Use the same Wi-Fi as the TV and choose "Smart TV (Wi-Fi)". The app finds the TV, then shows how to pair it. After updating to 1.7, pair an Android TV once more: open it on the Remote screen and tap "IP".</p>
       <p><strong>No response?</strong> Tap the pencil next to the device name and try another infrared code. Timers and scenes are kept.</p>
+      <p><strong>Every day.</strong> In the Timer tab, add a timer, choose "At a set time", then the days.</p>
+      <p><strong>New phone or family.</strong> Settings → Back up and share. Wi-Fi TVs must be paired again on the other phone.</p>
       <p><strong>Settings.</strong> Language, vibration, default temperature and on-time timers are under My Devices → Settings.</p>
     </section>
   </main>
